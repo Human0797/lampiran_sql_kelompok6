@@ -69,4 +69,6 @@ Query anomali menggunakan ambang eksplorasi: daya aktif di atas 5 kW atau tegang
 
 ## Catatan
 
-Dataset berisi lebih dari dua juta baris. Pemuatan dilakukan dengan `LOAD DATA` ke tabel staging, lalu dipindahkan ke tabel utama dalam transaksi besar, bukan satu `COMMIT` per baris. Lama pemuatan bergantung pada perangkat dan konfigurasi MySQL. Karena ada pembatasan dari konfigurasi php, maka wajib mengedit konfigurasi php.ini terlebih dahulu.
+Dataset berisi lebih dari dua juta baris. Pemuatan dilakukan dengan `LOAD DATA` ke tabel staging, lalu dipindahkan ke tabel utama dalam transaksi besar, bukan satu `COMMIT` per baris. Lama pemuatan bergantung pada perangkat, laptop saya pribadi 10 menit untuk memuat .txt pada mariadb, dan 3 menit untuk sqlite. 
+<br>
+Karena ada pembatasan dari konfigurasi php, maka wajib mengedit konfigurasi php.ini terlebih dahulu.
