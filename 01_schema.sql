@@ -1,10 +1,3 @@
--- 01_skema_profil_b.sql
--- Target: MariaDB 10.4+ / MySQL 8.0+ (uji ulang sintaks partisi pada versi yang dipakai).
--- Profil Gateway B: 50 node, satu pembacaan per node setiap 5 detik.
--- Catatan penting: tabel InnoDB yang dipartisi tidak mendukung FOREIGN KEY
--- pada MariaDB. Relasi data_kanal dijaga melalui pasangan id_pembacaan+waktu_pembacaan
--- dan pemeriksaan integritas pada skrip pemuatan/pengujian.
-
 CREATE DATABASE IF NOT EXISTS konsumsi_listrik
   CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
 USE konsumsi_listrik;

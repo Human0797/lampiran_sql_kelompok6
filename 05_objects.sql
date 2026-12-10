@@ -1,7 +1,4 @@
 -- 05_objects.sql
--- Target: MariaDB 10.4+ / InnoDB.
--- Membuat stored procedure untuk membangun ulang ringkasan energi per jam,
--- per node, dan per kanal dari data_pembacaan + data_kanal.
 
 USE konsumsi_listrik;
 

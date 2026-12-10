@@ -1,10 +1,9 @@
 -- 02_pemuatan_data_profil_b.sql
--- Sesuaikan path file. Aktifkan LOCAL INFILE pada client/server bila diperlukan.
--- Jalankan setelah 01_skema_profil_b.sql pada database kosong.
-USE konsumsi_listrik;
 
+USE konsumsi_listrik;
 TRUNCATE TABLE tabel_penampung;
 
+-- Sesuaikan path file. 
 LOAD DATA INFILE '/opt/lampp/temp/household_power_consumption.txt'
 INTO TABLE tabel_penampung
 CHARACTER SET utf8
